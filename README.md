@@ -104,3 +104,4 @@ A collection of awesome AI tools for everyday life
 - [How to Turn an Idea into a Prototype with AI](https://medium.com/design-bootcamp/how-to-turn-an-idea-into-a-prototype-with-ai-30bb3a1b5d13)
 - [Best AI Coding Assistant Tools](https://www.qodo.ai/blog/best-ai-coding-assistant-tools/)
 - [Best AI Chatbot](https://zapier.com/blog/best-ai-chatbot/)
+- [BidSharp](https://bidsharp.io/) - AI-powered proposal intelligence platform with automated critiques, risk scanners, and pricing calculators.
