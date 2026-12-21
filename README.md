@@ -82,6 +82,8 @@ A collection of awesome AI tools for everyday life
 - [Fireflies AI](https://fireflies.ai)
 - [Tactiq](https://tactiq.io)
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Tutor skill with source-grounded study paths, table-driven permissions and scripted behavior checks; own-material generation needs API keys.
 ### AI for Data Analysis & Business Intelligence
 - [Tableau AI](https://www.tableau.com)
 - [Power BI](https://powerbi.microsoft.com)
