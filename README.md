@@ -35,6 +35,7 @@ A collection of awesome AI tools for everyday life
 
 ### Visual Generation (Image/Video)
 - [Sora](https://sora.com)
+- [LobbyClip](https://www.lobbyclip.com/) — Paired-photo duo clips for friends, couples or pets; paid video generation with separate free photo-layout PNG downloads.
 - [DALL-E3](https://openai.com/index/dall-e-3/)
 - [Stable Diffusion](https://stability.ai)
 - [Midjourney](https://midjourney.com)
